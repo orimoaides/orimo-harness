@@ -1,0 +1,89 @@
+<section class="lesson-page" data-lesson="timeline">
+ <div class="lesson-kicker">歴史　2022–2026</div>
+ <h2>出力をもらう時代から、仕事を任せる時代へ</h2>
+ <p class="lesson-lead">AIに手を動かしてもらえる範囲が広がり、人が用意するものも変わりました。</p>
+ <div class="learn-timeline">
+  <div><p class="lesson-time">2022–2023</p><h3>出力を持ち帰る</h3><p>チャットで文案を出し、画像生成で素材をつくる。選んだ案を制作の場へ持ち込むのは人。</p><p class="lesson-example">人の仕事　選ぶ・貼る・仕上げる</p></div>
+  <div><p class="lesson-time">2024–2025</p><h3>道具とつないで動く</h3><p>MCPで外部の道具とつなぎ、Claude Codeなどがファイルの調査・編集・テストまで担う。</p><p class="lesson-example">人の仕事　目的・参照先・変更範囲を渡す</p></div>
+  <div><p class="lesson-time">2026</p><h3>仕事の環境を設計する</h3><p>AIが資料を探し、作業し、結果を検査して修正できる環境を整える。</p><p class="lesson-example">人の仕事　基準と確認の仕組みを整える</p></div>
+ </div>
+ <p class="lesson-source"><a href="https://note.com/ai_chousa/n/n9521474149dc">生成AIの用途の変遷</a>　<a href="https://www.anthropic.com/news/model-context-protocol">MCPの発表</a>　<a href="https://www.anthropic.com/news/claude-3-7-sonnet">Claude Codeの発表</a>　<a href="https://openai.com/index/harness-engineering/">OpenAIの開発事例</a></p>
+</section>
+
+<section class="lesson-page" data-lesson="handoff">
+ <div class="lesson-kicker">仕事の任せ方</div>
+ <h2>仕事を任せると、途中の判断も増える</h2>
+ <p class="lesson-lead">同じ「画面を直して」でも、作業のどこまでを任せるかで、必要な準備が変わります。</p>
+ <div class="learn-flow">
+  <div class="flow-row"><b>出力をもらう</b><span>AIが案を出す</span><i>→</i><span>人が画面に入れる</span><i>→</i><span>人が動作を見る</span></div>
+  <div class="flow-row active"><b>仕事を任せる</b><span>AIが資料を読む</span><i>→</i><span>AIが画面を編集</span><i>→</i><span>AIが検査し、修正</span></div>
+ </div>
+ <div class="learn-note"><b>人が先に決める</b><span>どの資料が正解か。どこまで変更できるか。何が確認できたら完了か。</span></div>
+ <p class="lesson-source"><a href="https://openai.com/index/harness-engineering/">OpenAIの開発事例</a>　<a href="https://www.anthropic.com/research/building-effective-agents">Anthropicのエージェント解説</a></p>
+</section>
+
+<section class="lesson-page" data-lesson="harness">
+ <div class="lesson-kicker">ハーネスの定義</div>
+ <h2>ハーネス＝モデル以外のすべて</h2>
+ <p class="lesson-lead">AIシステムのうち、モデルが仕事を進めるために、その外側に用意されているものです。</p>
+ <div class="learn-boundary">
+  <div class="model-core"><b>モデル</b><p>入力から内容を判断し、<br>返答や次の行動を出す</p></div>
+  <i>↔</i>
+  <div class="boundary-side"><b>ハーネス</b><div class="learn-termlist">
+   <span>指示・資料・記憶</span><span>道具・権限・実行環境</span>
+   <span>作業の手順・分担</span><span>検査・ログ・承認</span>
+  </div></div>
+ </div>
+ <div class="learn-note"><b>同じモデルでも</b><span>読める資料、できる操作、失敗から戻る手順が違えば、任せられる仕事は変わります。</span></div>
+ <p class="lesson-source"><a href="https://openai.com/index/harness-engineering/">OpenAIの開発事例</a>　<a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Anthropicのコンテキスト設計</a></p>
+</section>
+
+<section class="lesson-page" data-lesson="design">
+ <div class="lesson-kicker">デザインハーネス</div>
+ <h2>デザインの知見を渡し、ガードレールを敷く</h2>
+ <p class="lesson-lead">デザインハーネスは、デザインの仕事に使うハーネスです。</p>
+ <div class="design-pair">
+  <div><p class="lesson-time">AIが判断するために</p><h3>知見を渡す</h3><ul><li>誰が、どんな状況で使うか</li><li>デザイン原則と既存の部品</li><li>過去の判断理由と良い実例</li></ul></div>
+  <div><p class="lesson-time">任せられる範囲をつくるために</p><h3>ガードレールを敷く</h3><ul><li>使う部品、変えてよい範囲を決める</li><li>出力を検査し、逸脱を見つける</li><li>人が確認・承認する場面を決める</li></ul></div>
+ </div>
+ <div class="learn-note"><b>次の仕事へ</b><span>レビューで分かったことを手本やチェックに戻し、次の出力にも生かします。</span></div>
+ <p class="lesson-source"><a href="https://note.com/kgsi/n/n707d989e1a44">こぎそ「デザインハーネスとは何か」</a></p>
+</section>
+
+<section class="lesson-page" data-lesson="example">
+ <div class="lesson-kicker">適用例　申込フォーム</div>
+ <h2>「分かりやすく」を、判断できる材料にする</h2>
+ <p class="lesson-lead">初めて申し込む人が、入力を間違えても、どこを直せばよいか分かるようにしたい。</p>
+ <div class="example-table">
+  <div><b>文脈</b><span>スマホで入力を中断し、あとで戻る人もいる。</span></div>
+  <div><b>制約</b><span>障害や入力ミスは共通のエラー部品で示す。入力済みの値を消さない。</span></div>
+  <div><b>検証</b><span>スマホ幅でエラーを起こし、直す箇所と理由が分かるか確かめる。</span></div>
+  <div><b>フィードバック</b><span>レビューで見つけた分かりにくい案内を、修正例とともに手本へ戻す。</span></div>
+ </div>
+ <p class="lesson-source">授業用の例。デザインシステムと実際の利用状況に合わせて調整します。</p>
+</section>
+
+<section class="lesson-page" data-lesson="agents">
+ <div class="lesson-kicker">複数のAIで進める</div>
+ <h2>分担と討論も、ハーネスで決める</h2>
+ <p class="lesson-lead">役が増えるほど、仕事をどう分け、何を根拠に判断するかが大切になります。</p>
+ <div class="design-pair">
+  <div><p class="lesson-time">委任</p><h3>役割・道具・返すものを決める</h3><p>調査役には読み取りを。実装役には担当箇所を。親は結果と根拠を受け取り、突き合わせます。</p></div>
+  <div><p class="lesson-time">討論</p><h3>別々に考え、根拠を比べる</h3><p>異なる案を持たせ、見落としや食い違いを拾います。判断には出典やテストも使います。</p></div>
+ </div>
+ <div class="learn-note"><b>教室の外へ</b><span>誰に何を頼み、何を自分で確かめるか。草原のAIフクロウ戦で試してみましょう。</span></div>
+ <p class="lesson-source"><a href="https://code.claude.com/docs/en/sub-agents">Claude Codeのサブエージェント</a>　<a href="https://arxiv.org/abs/2508.17536">複数AIの討論と評価</a></p>
+</section>
+
+<section class="lesson-page" data-lesson="grow">
+ <div class="lesson-kicker">育つハーネス</div>
+ <h2>レビューで分かったことを、次の仕事の材料に</h2>
+ <p class="lesson-lead">その場で画面を直せば今回の仕事は終わる。理由と確かめ方が残れば、次の仕事も変わります。</p>
+ <div class="example-table">
+  <div><b>気づき</b><span>入力ミスのあと、どこを直すのか分かりにくかった。</span></div>
+  <div><b>理由と手本</b><span>スマホでは案内と入力欄が離れて見える。入力欄の近くに出した実例を残す。</span></div>
+  <div><b>次の検査</b><span>新しい画面でも入力を間違えて、直す場所まで迷わず進めるか調べる。</span></div>
+ </div>
+ <div class="learn-note"><b>試して更新する</b><span>理由や条件が変わったら手本も見直す。一つの指摘から、小さく育てられます。</span></div>
+ <p class="lesson-source"><a href="https://openai.com/index/harness-engineering/">開発でのフィードバックループ</a>　<a href="https://note.com/kgsi/n/n707d989e1a44">デザインハーネスの考え方</a></p>
+</section>

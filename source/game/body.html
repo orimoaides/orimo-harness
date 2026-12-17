@@ -1,0 +1,93 @@
+<div id="fit"><main id="stage" aria-label="デザインクエスト">
+<section id="title" class="scr">
+ <img class="title-landscape" id="title-landscape" alt="">
+ <img class="title-hero" id="title-hero" alt="">
+ <img class="title-owl" id="title-owl" alt="">
+ <img id="tlogo" class="logo" alt="デザインクエスト デザインハーネス">
+ <ul id="opening" class="win menu"><li>♪ 音ありで スタート</li><li>音なしで スタート</li></ul>
+ <ul id="tmenu" class="win menu" hidden><li>はじめから</li><li>つづきから</li><li>章をえらぶ</li></ul>
+</section>
+<section id="prologue" class="scr" hidden>
+ <div class="crawl"><h1>ひとつの返事から、<br>ひとつの仕事へ。</h1><p>2022–2026年　生成AIの使い方をたどる</p></div>
+ <small>Enter で授業へ</small>
+</section>
+<section id="scene" class="scr" hidden>
+ <img id="backdrop" class="bg" alt="">
+ <div id="chapter" class="win"></div><div id="progress" class="win" hidden></div>
+ <div id="blackboard" hidden><p>冒険者学校</p><h1>AIの歴史と<br>デザインハーネス</h1></div>
+ <img id="teacher" class="actor" alt="先生" hidden>
+ <img id="orimo" class="actor" alt="赤髪の冒険者" hidden>
+ <img id="companion" class="actor" alt="AIの仲間候補" hidden>
+ <nav id="map-stations" aria-label="マップの行き先" hidden>
+  <button data-stop="library" type="button">事例図書館</button>
+  <button data-stop="record" type="button">冒険の記録</button>
+  <button data-stop="battle" type="button">草原へ</button>
+ </nav>
+ <div id="encounter" class="win" hidden></div>
+ <div id="opponent" class="win" hidden><p>AIフクロウ</p><div id="hearts" aria-label="回答の記録"></div></div>
+</section>
+<section id="end" class="scr" hidden>
+ <img id="end-landscape" class="bg" alt="">
+ <div class="record">
+  <p class="record-label" id="end-score">ぼうけんの記録</p>
+  <h1>AIが 仲間に くわわった！</h1>
+  <div class="portrait"><img id="end-orimo" alt="赤髪の冒険者"><img id="end-ai" alt="AIの仲間"></div>
+  <ol id="review"></ol>
+  <p class="record-note">似た仕事に出会ったら、今回の経験を使ってみよう。</p>
+  <button id="end-notebook" type="button" class="k">知見帳に残す</button>
+  <button id="end-review" type="button" class="k">今回の答え合わせ</button>
+ </div>
+ <small>Enter で参考資料へ</small>
+</section>
+<section id="sheet" class="scr" aria-label="資料" hidden>
+ <aside class="sheet-nav" aria-label="授業の目次">
+  <div class="toc-label">冒険者学校</div><h2>授業ノート</h2>
+  <ol id="lesson-toc"></ol>
+  <div class="deck-meter" aria-hidden="true"><i></i></div>
+ </aside>
+ <div class="frame" aria-live="polite"><div class="in"></div><figure id="sheet-guide"><img alt="おりも先生"><figcaption>おりも先生</figcaption></figure></div>
+ <nav class="sheet-controls" aria-label="資料のページ送り">
+  <button id="sheet-prev" type="button">← 前の資料</button><p class="pos"></p><button id="sheet-next" type="button">次の資料 →</button>
+ </nav>
+</section>
+<div id="msg" class="win" hidden role="status"><span class="who"></span><span class="tx"></span><span class="nx">▼</span></div>
+<section id="quiz" class="win" aria-live="polite" hidden>
+ <div class="quiz-head"><p id="quizTitle"></p><div><small>矢印で選択・Enter で決定　｜　1–4 で直接回答</small><button id="quiz-hint" type="button" aria-controls="hint-copy" aria-expanded="false">ヒント [H]</button></div></div>
+ <p id="hint-copy" hidden></p>
+ <p id="question"></p><ul id="cmd" class="menu"></ul>
+ <div id="answer-note" hidden><p id="answer-text"></p><a id="answer-source" target="_blank" rel="noopener noreferrer">出典を開く</a><span class="next-label">Enter で次へ</span></div>
+</section>
+<section id="rank" class="win" hidden>
+ <h2>どの難易度に挑む？</h2><p>各10問　7問正解で合格</p>
+ <ul id="rank-menu" class="menu"></ul>
+</section>
+<section id="battleResult" class="win" hidden>
+ <h2></h2><p class="tally"></p><ul class="menu"></ul>
+</section>
+<section id="journal" class="win" aria-label="事例と冒険記録" hidden>
+ <div id="journal-kicker"></div><h2 id="journal-title"></h2><p id="journal-summary"></p>
+ <ul id="journal-menu" class="menu"></ul>
+ <p id="journal-note" hidden></p><a id="journal-source" hidden target="_blank" rel="noopener noreferrer"></a>
+</section>
+<section id="notebook" class="win" aria-label="知見帳" hidden>
+ <h2>育つハーネスの知見帳</h2>
+ <p>実際に起きたことと、次の仕事で確かめる条件を残す。</p>
+ <div class="notebook-library">
+  <label for="note-list">保存した知見</label><select id="note-list"></select>
+ </div>
+ <div id="notebook-entry">
+  <label for="note-observed">何が起きた？</label><textarea id="note-observed" rows="2" maxlength="140" placeholder="例　AIが以前の申込フォームを手本にし、エラー案内を省いた"></textarea>
+  <label for="note-next">次回に残す理由・手本・確認方法</label><textarea id="note-next" rows="3" maxlength="240" placeholder="例　最初に共通エラー部品の例を渡し、入力を間違えた状態から試す"></textarea>
+ </div>
+ <p id="notebook-status" role="status">入力内容はこのブラウザに保存します。</p>
+ <div class="notebook-actions">
+  <button id="notebook-example" type="button" class="k">例を見る</button>
+  <button id="notebook-copy" type="button" class="k">メモをコピー</button>
+  <button id="notebook-export" type="button" class="k">知見帳を書き出す</button>
+  <button id="notebook-save" type="button" class="k">知見帳に保存</button>
+  <button id="notebook-close" type="button" class="k">もどる</button>
+ </div>
+</section>
+<div id="places" class="win" hidden><p>どの章から はじめる？</p><ul class="menu"></ul></div>
+<div id="pad"><button class="k" id="bs" aria-pressed="false" title="BGMと効果音を切り替える（M）" type="button">音なし [M]</button></div>
+<div id="fade"></div></main></div>
